@@ -59,18 +59,18 @@ If you can access the Pi locally, run:
 hostname -I
 ```
 
-Use the first local address, usually something like `192.168.1.xxx`.
+Use the first local address, usually something like `xxx.xxx.x.xxx`.
 
 You can also find it in your router's connected-device list. The Pi hostname in this setup has previously been `Home`, so this may work on your local network:
 
 ```bash
-ssh YOUR_PI_USERNAME@Home
+ssh YOUR_PI_USERNAME@YOURNAME
 ```
 
 If that does not resolve, use the IP address:
 
 ```bash
-ssh YOUR_PI_USERNAME@192.168.1.xxx
+ssh YOUR_PI_USERNAME@xxx.xxx.x.xxx
 ```
 
 Replace `YOUR_PI_USERNAME` with the Linux username you created on the Pi. Do not assume it is `pi`.
@@ -100,13 +100,13 @@ Copy the contents of this project folder onto the Pi in `~/crewwar-verification-
 One easy method is to open a second terminal on your computer (not the SSH session) and use `scp` from the folder where you extracted this ZIP:
 
 ```bash
-scp -r crewwar-verification-bot YOUR_PI_USERNAME@192.168.1.xxx:~/
+scp -r crewwar-verification-bot YOUR_PI_USERNAME@xxx.xxx.x.xxx:~/
 ```
 
 Replace the username and IP with your actual values. If you use the hostname:
 
 ```bash
-scp -r crewwar-verification-bot YOUR_PI_USERNAME@Home:~/
+scp -r crewwar-verification-bot YOUR_PI_USERNAME@YOURNAME:~/
 ```
 
 Back in the SSH session:
